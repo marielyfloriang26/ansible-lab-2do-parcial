@@ -11,3 +11,12 @@ Automatizar la configuración de servidores Linux (Ubuntu 24.04) mediante el uso
 1. **Iniciar los servidores:**
    ```bash
    docker compose up -d
+   ```  
+
+2. **Ejecutar el playbook de Ansible:**
+   ```bash
+   docker exec -it server1 ansible-playbook -i /tmp/inventory.ini /tmp/playbook.yml
+   ``` 
+
+## Evidencia de ejecución exitosa
+![Resultado del Playbook](resultado.png)
