@@ -1,0 +1,12 @@
+services:
+  server1:
+    image: ubuntu:24.04
+    container_name: server1
+    command: sleep infinity
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+  server2:
+    image: ubuntu:24.04
+    container_name: server2
+    command: sleep infinity
